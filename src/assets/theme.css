@@ -1,0 +1,122 @@
+/* Police globale */
+body {
+  font-family: 'Nunito Sans', sans-serif;
+}
+
+/* Header - lien actif */
+.navbar .nav-link.active-link {
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* lien souligné au hover */
+.navbar .nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Hero */
+.hero-section h1 {
+  color: #F5F5F5;
+}
+
+.hero-section h2 {
+  color: #FFD700;
+}
+
+.hero-logo {
+  font-weight: 700;
+  font-size: 1.3rem;
+  padding: 6px 14px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(8px);
+  color: #fff;
+  border-radius: 20px;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Avatar effet */
+.hero-avatar {
+  border: 4px solid rgba(255,255,255,0.15);
+  transition: transform .3s ease;
+}
+.hero-avatar:hover { transform: scale(1.05); }
+
+.btn-hero {
+  color: #dc3545;        /* Couleur du texte */
+  border-color: #dc3545; /* Garde la bordure cohérente */
+}
+
+.btn-hero:hover {
+  color: #fff;           /* texte blanc au hover */
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+/* Cards */
+.project-card, .service-card, .card {
+  transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease;
+}
+.project-card:hover, .service-card:hover, .card:hover {
+  transform: translateY(-6px);
+  background-color: #efefef;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Boutons */
+.btn-info, .btn-outline-info {
+  transition: filter .15s ease;
+}
+.btn-info:hover {
+  filter: brightness(0.9);
+}
+.btn-outline-info:hover {
+  transform: translateY(-2px);
+}
+
+/* Footer social icons */
+.social-icon {
+  color: inherit;
+  transition: filter .15s ease, color .15s ease;
+}
+.social-icon:hover {
+  filter: brightness(0);
+  color: white;
+}
+
+/* Make images responsive and rounded */
+.img-rounded {
+  border-radius: 8px;
+}
+
+/* Modale custom backdrop */
+.modal-backdrop.show { background: rgba(0,0,0,0.6); }
+
+/* Empêche la modale de s'afficher derrière le Hero */
+.modal {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Amélioration lisibilité modale */
+.modal-content {
+  background: rgba(255,255,255,0.8) !important;
+}
+
+/* Fix backdrop */
+.modal-backdrop {
+  position: fixed;
+}
+
+/* Small utility */
+.text-uppercase { letter-spacing: 0.06em; }
+
+/* Accessibility: focus outline */
+a:focus, button:focus, input:focus, textarea:focus {
+  outline: 3px solid rgba(13,110,253,0.25);
+  outline-offset: 2px;
+}
